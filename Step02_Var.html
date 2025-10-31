@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step02_Var.html</title>
+</head>
+<body>
+    <script>
+        /*
+            [ 전역변수 | 지역변수 ]
+            전역변수: 
+            자바스크립트 코드 내에 어느 곳에서나 접근할 수 있는 변수
+
+            지역변수: 
+            정의된 블럭 {} 내에서만 사용할 수 있는 변수
+            (함수 안 : 선언된 함수에서만 사용가능)
+        */
+        // 전역변수
+        var global = '나는 전역변수';
+
+        function myFunc(){
+            var local = '나는 지역변수';
+            
+            console.log(global);
+            console.log(local)
+        }
+        
+        myFunc();
+
+        console.log(global);
+        console.log(local);
+    </script>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step04_Variable1.html</title>
+</head>
+<body>
+    <script>
+        /*
+            [ var ]
+            재선언 o
+            재할당 o 
+            범위 : 함수범위
+            호이스팅 : o
+
+            [ let ]
+            재선언 X 
+            재할당 O
+            범위 : 스코프{}범위
+            호이스팅 : X(처럼 보이지만 아님)
+
+            [ const ]
+            재선언 X 
+            재할당 X
+            범위 : 스코프{}범위
+            호이스팅: X(처럼 보이지만 일어남)
+        */
+    
+    let meal = '불고기';
+    meal = '비빔밥';
+    //let meal = '불고기'; let은 재선언 불가
+
+    var age1 = 28;
+    age1 = 18;
+    var age1 = 'old';
+
+    let level1 = 10;
+    console.log(level1);
+
+    function levelUP() {
+        let level1 = 30;
+        console.log(level1);
+    }
+    lveel1(); //30
+
+    if(true){
+        let level1 = 40;
+        console.log(level1); //40
+    }
+    console.log(level1); //10
+
+    for( var i=0; i<50; i++){}
+        console.log(i); //50
+
+    for( let j=0; j<50; j++){}
+    console.log(j);
+    
+    </script>
+</body>
+</html>

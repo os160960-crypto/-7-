@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step03_Range.html</title>
+</head>
+<body>
+    <script>
+        /*
+            [ var ]
+            지역변수로 사용될때 범위가 함수범위
+        */
+    
+        function varTest(){
+            var i = 10;
+            if(true){
+                var i = 20;
+                console.log('블록안의i:',i); //20
+            }
+            console.log('블록밖의i:',i); //20
+        }
+        function letTest(){
+            let i = 10;
+            if(true){
+                let i = 20;
+                console.log('블록안의i:',i); //20
+            }
+            console.log('블록밖의i:',i); //10
+        }
+        varTest();
+        letTest();
+    </script>
+</body>
+</html>

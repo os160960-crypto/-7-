@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step07_Function1.html</title>
+</head>
+<body>
+    <script>
+        /*
+            [ function type ]
+            - 특정 시점에 일괄 실행할 javascript를 모아놓는 역할
+            - javascript에서는 함수도 객체(값)이기 때문에 변수에 담거나
+            다른 함수를 호출하면서 인자로 전달할 수도 있다.
+        */
+        const f = function(){
+            console.log('하나');
+        }
+
+        //f();
+
+        const sbs = f;
+        sbs();
+
+        /*
+        [ 함수가 종료되는 시점 ]
+        1. 실행하다가 더이상 실행할게 없을때
+        2. 실행하다가 return이라는 예약어를 만났을떄
+        */
+    const a = function(){
+        return;
+        console.log('a함수');
+    }
+    a();
+    </script>
+</body>
+</html>
